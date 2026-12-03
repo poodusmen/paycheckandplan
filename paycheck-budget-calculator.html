@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Paycheck Budget Calculator: Bills by Paycheck</title>
+<meta name="description" content="Free paycheck budget calculator for weekly, biweekly and twice-monthly pay. See your monthly total and which bills each paycheck has to cover. No sign-up.">
+<link rel="canonical" href="https://poodusmen.github.io/paycheckandplan/paycheck-budget-calculator">
+<meta property="og:site_name" content="Paycheck & Plan">
+<meta property="og:title" content="Free Paycheck Budget Calculator: Bills by Paycheck">
+<meta property="og:description" content="Free paycheck budget calculator for weekly, biweekly and twice-monthly pay. See your monthly total and which bills each paycheck has to cover. No sign-up.">
+<meta property="og:url" content="https://poodusmen.github.io/paycheckandplan/paycheck-budget-calculator">
+<meta property="og:image" content="https://pe56d.s3.amazonaws.com/o_1k8ties421ibe39i1nfgv0737q1h.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Paycheck Budget Calculator: Bills by Paycheck">
+<meta name="twitter:description" content="Free paycheck budget calculator for weekly, biweekly and twice-monthly pay. See your monthly total and which bills each paycheck has to cover. No sign-up.">
+<meta name="twitter:image" content="https://pe56d.s3.amazonaws.com/o_1k8ties421ibe39i1nfgv0737q1h.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5f5b'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='700' fill='%23faf6ee' text-anchor='middle'%3EP%26amp;P%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Paycheck Budget Calculator", "url": "https://poodusmen.github.io/paycheckandplan/paycheck-budget-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Paycheck & Plan"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="./">Paycheck <span>&amp;</span> Plan</a>
+<nav><a href="./#templates">Templates</a><a href="./paycheck-budget-calculator">Budget calculator</a><a href="./free-2027-calendar-budget-printable">Free calendar</a><a href="./about">About</a></nav>
+</div></header>
+<main>
+<div class="wrap"><article style="padding:34px 0">
+<div class="crumbs" style="padding-top:0"><a href="./">Home</a> / Free tools / Paycheck budget calculator</div>
+<h1 style="color:var(--teal)">Paycheck budget calculator</h1>
+<p>Enter what you take home each payday and your regular bills. The calculator shows your monthly total, then puts each bill under the paycheck that has to cover it this month, so you can see which check is tight. Nothing you type leaves your browser.</p>
+<div class="calc">
+<div class="two">
+<div><label for="pay">Take-home pay per paycheck</label><input id="pay" type="number" min="0" step="0.01" value="1650"></div>
+<div><label for="freq">How often you're paid</label><select id="freq"><option value="weekly">Weekly</option><option value="biweekly" selected>Every two weeks</option><option value="semi">Twice a month (1st and 15th)</option><option value="monthly">Monthly</option></select></div>
+</div>
+<label for="first">Your next payday</label><input id="first" type="date">
+<label>Bills and regular expenses <span style="font-weight:400;color:var(--mut)">(due day 1 to 31, or 0 to split it across paychecks)</span></label>
+<div id="bills"></div>
+<button type="button" id="add" class="btn alt" style="margin-top:8px">+ Add a bill</button>
+<div class="sum"><div>Monthly take-home<b id="mi"></b></div><div>Monthly bills<b id="mb"></b></div><div>Left over each month<b id="ml"></b></div></div>
+<h3 style="margin:18px 0 4px">Bills by paycheck for <span id="monthname"></span></h3>
+<table class="res"><thead><tr><th>Payday</th><th>Bills this check covers</th><th>Left from this check</th></tr></thead><tbody id="plan"></tbody></table>
+</div>
+<h2>How to read the results</h2>
+<p>Each bill goes to the most recent payday on or before its due date. If a bill is due before your first payday of the month, it lands on the last paycheck of the month instead, because that's the money you'd use to pay it. A red number means that paycheck doesn't cover its bills on its own, even if the month as a whole looks fine.</p>
+<p>When that happens, you have a few options: move a due date (many lenders and utilities will change it if you ask), set aside part of the earlier check for the bill, or shift a flexible expense like groceries to a lighter paycheck.</p>
+<h2>Weekly and every-two-weeks pay: the extra paycheck</h2>
+<p>If you're paid every two weeks, you get 26 paychecks a year, not 24. Two months each year have three paydays. The calculator's monthly total already counts that (pay &times; 26 &divide; 12). In a month with three paydays, the third check usually has nothing assigned, which makes it a good time to pay down debt or fill savings.</p>
+<h2>Want this as a spreadsheet?</h2>
+<p>The <a href="paycheck-budget-debt-payoff-planner">Paycheck Budget &amp; Debt Payoff Planner</a> does the same thing for every month of the year, tracks what you actually spend, and adds a debt payoff plan. It works in Google Sheets and Excel.</p>
+</article></div>
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+const rows=$('#bills');
+const start=[['Rent',1400,1],['Car payment',320,15],['Phone',65,20],['Internet',60,8],['Car insurance',140,25],['Groceries (per month)',500,0]];
+function addRow(n='',a='',d=''){
+  const r=document.createElement('div');r.className='row';
+  r.innerHTML='<input aria-label="Bill name" placeholder="Bill" value="'+n+'"><input aria-label="Amount" type="number" min="0" step="0.01" placeholder="$" value="'+a+'"><input aria-label="Due day of month (0 = spread out)" type="number" min="0" max="31" placeholder="Due" value="'+d+'"><button type="button" aria-label="Remove">&times;</button>';
+  r.querySelector('button').onclick=()=>{r.remove();run();};
+  r.querySelectorAll('input').forEach(i=>i.oninput=run);
+  rows.appendChild(r);
+}
+start.forEach(b=>addRow(...b));
+$('#add').onclick=()=>{addRow();};
+['#pay','#freq','#first'].forEach(s=>$(s).oninput=run);
+const fmt=v=>(v<0?'-':'')+'$'+Math.abs(Math.round(v*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function paydays(first,freq,y,m){
+  const out=[];const d0=new Date(first+'T12:00:00');if(isNaN(d0))return out;
+  const ms=new Date(y,m,1,12),me=new Date(y,m+1,0,12);
+  if(freq==='semi'){out.push(new Date(y,m,1,12));out.push(new Date(y,m,15,12));return out;}
+  if(freq==='monthly'){const day=Math.min(d0.getDate(),me.getDate());out.push(new Date(y,m,day,12));return out;}
+  const step=freq==='weekly'?7:14;let d=new Date(d0);
+  while(d>ms)d.setDate(d.getDate()-step);
+  while(d<ms)d.setDate(d.getDate()+step);
+  while(d<=me){out.push(new Date(d));d.setDate(d.getDate()+step);}
+  return out;
+}
+function run(){
+  const pay=parseFloat($('#pay').value)||0,freq=$('#freq').value,first=$('#first').value;
+  const per={weekly:52,biweekly:26,semi:24,monthly:12}[freq];
+  const monthly=pay*per/12;
+  const bills=[...rows.children].map(r=>{const i=r.querySelectorAll('input');return{n:i[0].value||'Bill',a:parseFloat(i[1].value)||0,d:parseInt(i[2].value)||0};}).filter(b=>b.a>0);
+  const total=bills.reduce((s,b)=>s+b.a,0);
+  $('#mi').textContent=fmt(monthly);$('#mb').textContent=fmt(total);
+  const left=monthly-total;$('#ml').textContent=fmt(left);$('#ml').className=left>=0?'ok':'bad';
+  const now=new Date();const y=now.getFullYear(),m=now.getMonth();
+  const pd=paydays(first,freq,y,m);
+  const tb=$('#plan');tb.innerHTML='';
+  if(!pd.length){tb.innerHTML='<tr><td colspan="3">Enter your next payday to see the plan for this month.</td></tr>';return;}
+  const groups=pd.map(d=>({d,items:[],sum:0}));
+  bills.forEach(b=>{
+    if(!b.d){const share=b.a/groups.length;groups.forEach(g=>{g.items.push(b.n+' ('+fmt(share)+', split)');g.sum+=share;});return;}
+    let g=groups[0];
+    for(const x of groups){if(x.d.getDate()<=b.d)g=x;}
+    if(groups[0].d.getDate()>b.d)g=groups[groups.length-1];
+    g.items.push(b.n+' ('+fmt(b.a)+', due the '+b.d+')');g.sum+=b.a;
+  });
+  groups.forEach(g=>{
+    const rest=pay-g.sum;
+    const tr=document.createElement('tr');
+    tr.innerHTML='<td>'+g.d.toLocaleDateString('en-US',{month:'short',day:'numeric'})+'</td><td>'+(g.items.join('<br>')||'Nothing assigned')+'</td><td class="'+(rest>=0?'ok':'bad')+'">'+fmt(rest)+'</td>';
+    tb.appendChild(tr);
+  });
+  $('#monthname').textContent=new Date(y,m,1).toLocaleDateString('en-US',{month:'long',year:'numeric'});
+}
+const t=new Date();t.setDate(t.getDate()+((5-t.getDay()+7)%7));$('#first').value=t.toISOString().slice(0,10);
+run();
+})();
+</script>
+</main>
+<footer><div class="wrap">
+<p><a href="https://www.etsy.com/shop/PaycheckAndPlanShop" rel="noopener">Etsy shop</a><a href="https://ethanverse255.gumroad.com" rel="noopener">Gumroad</a><a href="https://payhip.com/paycheckandplan" rel="noopener">Payhip</a><a href="https://www.pinterest.com/ethancardenas038/" rel="noopener">Pinterest</a></p>
+<p>&copy; 2026 Paycheck &amp; Plan, made by Ethan Cardenas in Southern California. Spreadsheets and printables for personal use. Nothing on this site is financial or tax advice.</p>
+</div></footer>
+</body>
+</html>
