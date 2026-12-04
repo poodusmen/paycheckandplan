@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Debt Snowball vs Avalanche Calculator (Free, No Sign-Up)</title>
+<meta name="description" content="Free debt snowball and avalanche calculator. Enter your debts and extra payment to see your debt-free date, total interest and payoff order for each method.">
+<link rel="canonical" href="https://poodusmen.github.io/paycheckandplan/debt-snowball-calculator">
+<meta property="og:site_name" content="Paycheck & Plan">
+<meta property="og:title" content="Debt Snowball vs Avalanche Calculator (Free, No Sign-Up)">
+<meta property="og:description" content="Enter your debts and extra payment to see your debt-free date, total interest and payoff order with the snowball and avalanche methods.">
+<meta property="og:url" content="https://poodusmen.github.io/paycheckandplan/debt-snowball-calculator">
+<meta property="og:image" content="https://pe56d.s3.amazonaws.com/o_1k8mpir8e8851tb3t1o1ose18o51h.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Debt Snowball vs Avalanche Calculator (Free, No Sign-Up)">
+<meta name="twitter:description" content="Enter your debts and extra payment to see your debt-free date, total interest and payoff order with the snowball and avalanche methods.">
+<meta name="twitter:image" content="https://pe56d.s3.amazonaws.com/o_1k8mpir8e8851tb3t1o1ose18o51h.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5f5b'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='700' fill='%23faf6ee' text-anchor='middle'%3EP%26amp;P%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<style>
+.drow{display:grid;grid-template-columns:1.6fr 1fr .7fr 1fr 34px;gap:8px;align-items:center;margin:6px 0}
+.drow button{border:0;background:none;color:#a33;font-size:20px;cursor:pointer}
+.dhead{display:grid;grid-template-columns:1.6fr 1fr .7fr 1fr 34px;gap:8px;font-size:13px;color:var(--mut);font-weight:600;margin-top:10px}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0}
+.cmp div{background:var(--cream);border-radius:8px;padding:12px;border:2px solid transparent}
+.cmp div.best{border-color:var(--gold)}
+.cmp h4{margin:0 0 6px;font-size:15px;color:var(--teal)}
+.cmp b{display:block;font-size:21px;color:var(--ink)}
+.cmp span{font-size:14px;color:var(--mut)}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.seg button{font:inherit;font-size:14px;padding:7px 12px;border-radius:7px;border:1.5px solid var(--teal);background:#fff;color:var(--teal);cursor:pointer}
+.seg button.on{background:var(--teal);color:#fff}
+.warn{color:#b3261e;font-size:14.5px;margin:8px 0 0}
+.scroll{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin-top:8px}
+.scroll table.res{margin-top:0}
+@media(max-width:600px){.drow,.dhead{grid-template-columns:1fr 1fr 1fr 28px;gap:6px}
+.drow{margin:4px 0 12px}.drow input:nth-child(1){grid-column:1/4;grid-row:1}.drow button{grid-column:4;grid-row:1}
+.drow input:nth-child(2),.drow input:nth-child(3),.drow input:nth-child(4){grid-row:2}
+.dhead span:first-child{display:none}.dhead span:last-child{display:none}.calc input{padding:8px 8px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Debt Snowball vs Avalanche Calculator", "url": "https://poodusmen.github.io/paycheckandplan/debt-snowball-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Paycheck & Plan"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+{"@type": "Question", "name": "What is the difference between the debt snowball and debt avalanche?", "acceptedAnswer": {"@type": "Answer", "text": "Both pay the minimum on every debt and put all extra money on one focus debt. The snowball picks the smallest balance first; the avalanche picks the highest interest rate first. The avalanche usually costs less interest; the snowball pays off the first debt sooner."}},
+{"@type": "Question", "name": "What happens when a debt is paid off?", "acceptedAnswer": {"@type": "Answer", "text": "Its whole payment rolls over to the next debt on the list, so the payment on the focus debt grows each time a debt is cleared. This calculator keeps your total monthly payment the same until everything is paid."}},
+{"@type": "Question", "name": "How accurate is the payoff date?", "acceptedAnswer": {"@type": "Answer", "text": "It is an estimate. The calculator charges one month of interest at APR divided by 12 on each balance and assumes payments are made on time with no new charges. Your lender's statement is the exact number."}}
+]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="./">Paycheck <span>&amp;</span> Plan</a>
+<nav><a href="./#templates">Templates</a><a href="./paycheck-budget-calculator">Budget calculator</a><a href="./debt-snowball-calculator">Debt calculator</a><a href="./free-2027-calendar-budget-printable">Free calendar</a><a href="./about">About</a></nav>
+</div></header>
+<main>
+<div class="wrap"><article style="padding:34px 0">
+<div class="crumbs" style="padding-top:0"><a href="./">Home</a> / Free tools / Debt snowball calculator</div>
+<h1 style="color:var(--teal)">Debt snowball vs avalanche calculator</h1>
+<p>List your debts, add what you can pay on top of the minimums, and see your debt-free date, the total interest and the order your debts disappear with each method. Nothing you type leaves your browser.</p>
+<div class="calc">
+<div class="dhead"><span>Debt</span><span>Balance ($)</span><span>APR (%)</span><span>Minimum ($/mo)</span><span></span></div>
+<div id="debts"></div>
+<button type="button" id="add" class="btn alt" style="margin-top:8px">+ Add a debt</button>
+<div class="two">
+<div><label for="extra">Extra payment each month ($)</label><input id="extra" type="number" min="0" step="1" value="200"></div>
+<div><label for="start">First payment month</label><input id="start" type="month"></div>
+</div>
+<p id="warn" class="warn" hidden></p>
+<div class="cmp" id="cmp"></div>
+<label>Show the plan for</label>
+<div class="seg" id="seg"><button type="button" data-m="snowball" class="on">Snowball</button><button type="button" data-m="avalanche">Avalanche</button></div>
+<h3 style="margin:16px 0 4px">Payoff order</h3>
+<table class="res"><thead><tr><th>#</th><th>Debt</th><th>Paid off</th><th>Interest paid</th></tr></thead><tbody id="order"></tbody></table>
+<h3 style="margin:18px 0 4px">Month by month</h3>
+<div class="scroll"><table class="res"><thead><tr><th>Month</th><th>Focus debt</th><th>Paid this month</th><th>Total left</th></tr></thead><tbody id="sched"></tbody></table></div>
+</div>
+
+<h2>Snowball or avalanche: which should you pick?</h2>
+<p>Both methods pay the minimum on every debt and put every extra dollar on one <em>focus</em> debt. When the focus debt is gone, its whole payment rolls over to the next one, so the payment keeps growing without you paying more each month.</p>
+<ul>
+<li><strong>Snowball</strong> (smallest balance first): you clear your first debt sooner, which keeps a lot of people motivated.</li>
+<li><strong>Avalanche</strong> (highest APR first): usually the least total interest and sometimes an earlier debt-free date.</li>
+</ul>
+<p>If the two results above are close, pick the one you will stick with. If the avalanche saves a lot, it may be worth the slower first win.</p>
+<h2>How the calculator works</h2>
+<p>Each month it adds interest at APR &divide; 12 to every balance, pays each minimum (or the rest of the balance if that is smaller), then sends the extra amount and any freed-up minimums to the focus debt. It assumes on-time payments and no new charges. It is an estimate for planning, not financial advice; your statements have the exact numbers.</p>
+<p>If a minimum payment is lower than that debt's monthly interest, the balance grows on its own, and the calculator warns you.</p>
+<h2>Track it every month</h2>
+<p>The <a href="https://payhip.com/b/myOuv" rel="noopener">Debt Snowball &amp; Avalanche Payoff Planner</a> spreadsheet ($2.99, Google Sheets and Excel) runs this plan for up to 15 debts with a 30-year schedule, one-time payments and a payment log. Prefer a budget that also plans every paycheck? See the <a href="paycheck-budget-debt-payoff-planner">Paycheck Budget &amp; Debt Payoff Planner</a>, or try the free <a href="paycheck-budget-calculator">paycheck budget calculator</a>.</p>
+<details><summary>What is the difference between the debt snowball and debt avalanche?</summary><p>Both pay the minimum on every debt and put all extra money on one focus debt. The snowball picks the smallest balance first; the avalanche picks the highest interest rate first. The avalanche usually costs less interest; the snowball pays off the first debt sooner.</p></details>
+<details><summary>What happens when a debt is paid off?</summary><p>Its whole payment rolls over to the next debt on the list. Your total monthly payment stays the same until everything is paid.</p></details>
+<details><summary>How accurate is the payoff date?</summary><p>It is an estimate: one month of interest at APR &divide; 12 on each balance, on-time payments, no new charges. Your lender's statement is the exact number.</p></details>
+</article></div>
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+const box=$('#debts');
+const start=[['Credit card A',3200,27.99,95],['Store card',850,19.99,35],['Car loan',9400,7.5,310],['Personal loan',4100,13.9,140]];
+function addRow(n='',b='',a='',m=''){
+  const r=document.createElement('div');r.className='drow';
+  r.innerHTML='<input aria-label="Debt name" placeholder="Debt" value="'+n+'"><input aria-label="Balance" type="number" min="0" step="0.01" value="'+b+'"><input aria-label="APR percent" type="number" min="0" step="0.01" value="'+a+'"><input aria-label="Minimum payment" type="number" min="0" step="0.01" value="'+m+'"><button type="button" aria-label="Remove">&times;</button>';
+  r.querySelector('button').onclick=()=>{r.remove();run();};
+  r.querySelectorAll('input').forEach(i=>i.oninput=run);
+  box.appendChild(r);
+}
+start.forEach(d=>addRow(...d));
+$('#add').onclick=()=>addRow();
+$('#extra').oninput=run;$('#start').oninput=run;
+let mode='snowball';
+document.querySelectorAll('#seg button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;document.querySelectorAll('#seg button').forEach(x=>x.classList.toggle('on',x===b));render();});
+const fmt=v=>'$'+(Math.round(v*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function read(){return [...box.children].map((r,i)=>{const v=r.querySelectorAll('input');return{n:v[0].value||('Debt '+(i+1)),b:parseFloat(v[1].value)||0,apr:parseFloat(v[2].value)||0,min:parseFloat(v[3].value)||0,i};}).filter(d=>d.b>0);}
+// Simulate a payoff plan. method: snowball | avalanche | minimum
+function simulate(debts,extra,method){
+  const ds=debts.map(d=>({...d,bal:d.b,int:0,paidMonth:null}));
+  const order=ds.slice().sort(method==='avalanche'?(x,y)=>y.apr-x.apr||x.b-y.b:(x,y)=>x.b-y.b||y.apr-x.apr);
+  const budget=ds.reduce((s,d)=>s+d.min,0)+(method==='minimum'?0:extra);
+  const rows=[];let month=0,totalInt=0;
+  while(ds.some(d=>d.bal>0.005)&&month<600){
+    month++;
+    ds.forEach(d=>{if(d.bal>0.005){const it=d.bal*d.apr/100/12;d.bal+=it;d.int+=it;totalInt+=it;}});
+    let pool=method==='minimum'?ds.reduce((s,d)=>s+(d.bal>0.005?d.min:0),0):budget;
+    let paid=0;
+    ds.forEach(d=>{if(d.bal>0.005){const p=Math.min(d.min,d.bal,pool);d.bal-=p;pool-=p;paid+=p;}});
+    let focus=null;
+    if(method!=='minimum'){for(const d of order){if(d.bal>0.005){if(!focus)focus=d;const p=Math.min(d.bal,pool);d.bal-=p;pool-=p;paid+=p;if(pool<=0.005)break;}}}
+    ds.forEach(d=>{if(d.bal<=0.005&&d.paidMonth===null){d.bal=0;d.paidMonth=month;}});
+    rows.push({month,focus:focus?focus.n:'',paid,left:ds.reduce((s,d)=>s+Math.max(d.bal,0),0)});
+  }
+  const done=!ds.some(d=>d.bal>0.005);
+  return{months:done?month:null,totalInt,rows,order:ds.slice().sort((a,b)=>(a.paidMonth??1e9)-(b.paidMonth??1e9)),done};
+}
+function monthLabel(k){const s=$('#start').value||'';const [y,m]=s.split('-').map(Number);const d=new Date(y||2027,(m||1)-1+k-1,1);return d.toLocaleDateString('en-US',{month:'short',year:'numeric'});}
+let res={};
+function run(){
+  const debts=read(),extra=parseFloat($('#extra').value)||0;
+  const w=debts.filter(d=>d.min<=d.b*d.apr/100/12+0.005&&d.b>0);
+  const warn=$('#warn');
+  if(w.length){warn.hidden=false;warn.textContent='Heads up: the minimum on '+w.map(d=>d.n).join(', ')+' does not cover its monthly interest, so on its own that balance would grow.';}else warn.hidden=true;
+  res={snowball:simulate(debts,extra,'snowball'),avalanche:simulate(debts,extra,'avalanche'),minimum:simulate(debts,extra,'minimum')};
+  const c=$('#cmp');c.innerHTML='';
+  const best=['snowball','avalanche'].reduce((a,b)=>res[a].totalInt<=res[b].totalInt?a:b);
+  [['snowball','Snowball (smallest first)'],['avalanche','Avalanche (highest APR first)'],['minimum','Minimums only']].forEach(([k,t])=>{
+    const r=res[k];const d=document.createElement('div');if(k===best&&debts.length)d.className='best';
+    d.innerHTML='<h4>'+t+'</h4>'+(r.done?'<b>'+monthLabel(r.months)+'</b><span>Debt-free in '+r.months+' months</span><br><span>Interest: '+fmt(r.totalInt)+'</span>':'<b>Not paid off</b><span>within 50 years at these payments</span>');
+    c.appendChild(d);
+  });
+  if(res.snowball.done&&res.minimum.done||res.snowball.done&&!res.minimum.done){
+    const s=document.createElement('div');
+    const saved=res.minimum.done?res.minimum.totalInt-res[best].totalInt:null;
+    s.innerHTML='<h4>Extra payment saves</h4><b>'+(saved!==null?fmt(saved):'—')+'</b><span>in interest vs minimums only ('+best+')</span>';
+    c.appendChild(s);
+  }
+  render();
+}
+function render(){
+  const r=res[mode];if(!r)return;
+  const o=$('#order');o.innerHTML='';
+  r.order.forEach((d,i)=>{const tr=document.createElement('tr');tr.innerHTML='<td>'+(i+1)+'</td><td>'+d.n.replace(/</g,'&lt;')+'</td><td>'+(d.paidMonth?monthLabel(d.paidMonth)+' (month '+d.paidMonth+')':'not within 50 years')+'</td><td>'+fmt(d.int)+'</td>';o.appendChild(tr);});
+  const s=$('#sched');s.innerHTML='';
+  r.rows.forEach(x=>{const tr=document.createElement('tr');tr.innerHTML='<td>'+monthLabel(x.month)+'</td><td>'+x.focus.replace(/</g,'&lt;')+'</td><td>'+fmt(x.paid)+'</td><td>'+fmt(x.left)+'</td>';s.appendChild(tr);});
+}
+const t=new Date();t.setMonth(t.getMonth()+1);$('#start').value=t.toISOString().slice(0,7);
+window.__debtCalc={simulate};
+run();
+})();
+</script>
+</main>
+<footer><div class="wrap">
+<p><a href="https://www.etsy.com/shop/PaycheckAndPlanShop" rel="noopener">Etsy shop</a><a href="https://ethanverse255.gumroad.com" rel="noopener">Gumroad</a><a href="https://payhip.com/paycheckandplan" rel="noopener">Payhip</a><a href="https://www.pinterest.com/ethancardenas038/" rel="noopener">Pinterest</a></p>
+<p>&copy; 2026 Paycheck &amp; Plan, made by Ethan Cardenas in Southern California. Spreadsheets and printables for personal use. Nothing on this site is financial or tax advice.</p>
+</div></footer>
+</body>
+</html>
