@@ -3,58 +3,97 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Freelancer Income, Expense &amp; Quarterly Tax Tracker</title>
-<meta name="description" content="Self-employed spreadsheet: log income, expenses by Schedule C category and mileage, then see roughly how much to set aside each quarter. Google Sheets + Excel.">
+<title>Freelancer Income, Expense &amp; Quarterly Tax Tracker | Small Batch Math</title>
+<meta name="description" content="Freelancer income and quarterly tax tracker for Google Sheets and Excel: invoices, clients, Schedule C expenses, mileage at the IRS rate and what to set aside">
 <link rel="canonical" href="https://poodusmen.github.io/paycheckandplan/freelancer-income-expense-tax-tracker">
-<meta property="og:site_name" content="Paycheck & Plan">
-<meta property="og:title" content="Freelancer Income, Expense &amp; Quarterly Tax Tracker">
-<meta property="og:description" content="Self-employed spreadsheet: log income, expenses by Schedule C category and mileage, then see roughly how much to set aside each quarter. Google Sheets + Excel.">
+<meta property="og:site_name" content="Bramble &amp; Budget">
+<meta property="og:title" content="Freelancer Income, Expense &amp; Quarterly Tax Tracker | Small Batch Math">
+<meta property="og:description" content="Freelancer income and quarterly tax tracker for Google Sheets and Excel: invoices, clients, Schedule C expenses, mileage at the IRS rate and what to set aside">
 <meta property="og:url" content="https://poodusmen.github.io/paycheckandplan/freelancer-income-expense-tax-tracker">
-<meta property="og:image" content="https://pe56d.s3.amazonaws.com/o_1k8mpl94sncchhs1vhs1lpu5o71h.png">
+<meta property="og:image" content="https://pe56d.s3.amazonaws.com/o_1k92q54mj1r6b1deb1n8c9gv1n9o1t.jpg">
+<meta name="twitter:image" content="https://pe56d.s3.amazonaws.com/o_1k92q54mj1r6b1deb1n8c9gv1n9o1t.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Freelancer Income, Expense &amp; Quarterly Tax Tracker">
-<meta name="twitter:description" content="Self-employed spreadsheet: log income, expenses by Schedule C category and mileage, then see roughly how much to set aside each quarter. Google Sheets + Excel.">
-<meta name="twitter:image" content="https://pe56d.s3.amazonaws.com/o_1k8mpl94sncchhs1vhs1lpu5o71h.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5f5b'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='700' fill='%23faf6ee' text-anchor='middle'%3EP%26amp;P%3C/text%3E%3C/svg%3E">
+<meta name="twitter:title" content="Freelancer Income, Expense &amp; Quarterly Tax Tracker | Small Batch Math">
+<meta name="twitter:description" content="Freelancer income and quarterly tax tracker for Google Sheets and Excel: invoices, clients, Schedule C expenses, mileage at the IRS rate and what to set aside">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5f5b'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='700' fill='%23faf6ee' text-anchor='middle'%3EB%26amp;B%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="./style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Freelancer Income, Expense & Quarterly Tax Tracker", "description": "Self-employed spreadsheet: log income, expenses by Schedule C category and mileage, then see roughly how much to set aside each quarter. Google Sheets + Excel.", "image": ["https://pe56d.s3.amazonaws.com/o_1k8mpl94sncchhs1vhs1lpu5o71h.png", "https://pe56d.s3.amazonaws.com/o_1k8mpl94sisorjuaqhug1rpp1i.png", "https://pe56d.s3.amazonaws.com/o_1k8mpl94s5v132u1alr1quu126h1j.png"], "brand": {"@type": "Brand", "name": "Paycheck & Plan"}, "category": "Budget & money", "url": "https://poodusmen.github.io/paycheckandplan/freelancer-income-expense-tax-tracker", "offers": [{"@type": "Offer", "price": "7.49", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://www.etsy.com/listing/4629165010", "seller": {"@type": "Organization", "name": "Etsy - PaycheckAndPlanShop"}}, {"@type": "Offer", "price": "7.49", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://ethanverse255.gumroad.com/l/demdjo", "seller": {"@type": "Organization", "name": "Paycheck & Plan"}}, {"@type": "Offer", "price": "7.49", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://payhip.com/b/RxSLm", "seller": {"@type": "Organization", "name": "Paycheck & Plan"}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this tax advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. The numbers are estimates to help you plan. Check your actual filing with a tax professional or tax software."}}, {"@type": "Question", "name": "Does it handle state taxes?", "acceptedAnswer": {"@type": "Answer", "text": "It estimates federal income and self-employment tax. Add your state rate as an extra set-aside if you need to."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Freelancer Income, Expense & Quarterly Tax Tracker", "description": "Freelancer income and quarterly tax tracker for Google Sheets and Excel: invoices, clients, Schedule C expenses, mileage at the IRS rate and what to set aside", "image": ["https://pe56d.s3.amazonaws.com/o_1k92q54mj1r6b1deb1n8c9gv1n9o1t.jpg", "https://pe56d.s3.amazonaws.com/o_1k92q54mjens1pm81h72g4b1l581u.jpg", "https://pe56d.s3.amazonaws.com/o_1k92q54mjehe1t852gc1h9h1r1a1v.jpg"], "brand": {"@type": "Brand", "name": "Small Batch Math"}, "offers": [{"@type": "Offer", "url": "https://brambleandbudget.etsy.com/listing/4629165010", "price": "4.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, {"@type": "Offer", "url": "https://ethanverse255.gumroad.com/l/demdjo", "price": "4.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, {"@type": "Offer", "url": "https://payhip.com/b/RxSLm", "price": "4.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need Excel?", "acceptedAnswer": {"@type": "Answer", "text": "No. It opens in Google Sheets for free (upload the file to Google Drive), and it also works in Microsoft Excel."}}, {"@type": "Question", "name": "Does it connect to my bank or accounts?", "acceptedAnswer": {"@type": "Answer", "text": "No. You type in your own numbers. Nothing is linked to any account."}}, {"@type": "Question", "name": "How do I get the file?", "acceptedAnswer": {"@type": "Answer", "text": "Right after checkout you get a download link on the page and by email. On Etsy, it's under You > Purchases. It's a digital file; nothing is shipped."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://poodusmen.github.io/paycheckandplan/"}, {"@type": "ListItem", "position": 2, "name": "Freelancer Income, Expense & Quarterly Tax Tracker", "item": "https://poodusmen.github.io/paycheckandplan/freelancer-income-expense-tax-tracker"}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="brand" href="./">Paycheck <span>&amp;</span> Plan</a>
+<a class="brand" href="./">Bramble <span>&amp;</span> Budget</a>
 <nav><a href="./#templates">Templates</a><a href="./paycheck-budget-calculator">Budget calculator</a><a href="./debt-snowball-calculator">Debt calculator</a><a href="./free-2027-calendar-budget-printable">Free calendar</a><a href="./about">About</a></nav>
 </div></header>
 <main>
 <div class="wrap">
-<div class="crumbs"><a href="./">Home</a> / <a href="./#money">Budget & money</a> / Freelancer Income, Expense &amp; Quarterly Tax Tracker</div>
+<div class="crumbs"><a href="./">Home</a> / <a href="./#biz">Small business tools</a> / Freelancer Income, Expense &amp; Quarterly Tax Tracker</div>
 <div class="prod">
-<div class="gal"><img src="https://pe56d.s3.amazonaws.com/o_1k8mpl94sncchhs1vhs1lpu5o71h.png" alt="Freelancer Income, Expense &amp; Quarterly Tax Tracker - preview 1" loading="eager"><img src="https://pe56d.s3.amazonaws.com/o_1k8mpl94sisorjuaqhug1rpp1i.png" alt="Freelancer Income, Expense &amp; Quarterly Tax Tracker - preview 2" loading="lazy"><img src="https://pe56d.s3.amazonaws.com/o_1k8mpl94s5v132u1alr1quu126h1j.png" alt="Freelancer Income, Expense &amp; Quarterly Tax Tracker - preview 3" loading="lazy"></div>
+<div class="gal"><img src="https://pe56d.s3.amazonaws.com/o_1k92q54mj1r6b1deb1n8c9gv1n9o1t.jpg" alt="Freelancer Income, Expense &amp; Quarterly Tax Tracker - preview 1" loading="eager" width="1200" height="900"><img src="https://pe56d.s3.amazonaws.com/o_1k92q54mjens1pm81h72g4b1l581u.jpg" alt="Freelancer Income, Expense &amp; Quarterly Tax Tracker - preview 2" loading="lazy" width="1200" height="900"><img src="https://pe56d.s3.amazonaws.com/o_1k92q54mjehe1t852gc1h9h1r1a1v.jpg" alt="Freelancer Income, Expense &amp; Quarterly Tax Tracker - preview 3" loading="lazy" width="1200" height="900"></div>
 <div>
 <h1>Freelancer Income, Expense &amp; Quarterly Tax Tracker</h1>
-<p class="meta">Spreadsheet (Google Sheets + Excel) &middot; instant download</p>
-<div class="big">$7.49</div>
-<a class="btn" href="https://www.etsy.com/listing/4629165010" rel="noopener">Buy on Etsy</a><a class="btn alt" href="https://ethanverse255.gumroad.com/l/demdjo" rel="noopener">Buy on Gumroad</a><a class="btn alt" href="https://payhip.com/b/RxSLm" rel="noopener">Buy on Payhip</a>
+<p class="meta">Spreadsheet for Google Sheets and Excel &middot; by Small Batch Math &middot; instant download</p>
+<div class="big">$4.99</div>
+<a class="btn" href="https://brambleandbudget.etsy.com/listing/4629165010" rel="noopener">Buy on Etsy</a><a class="btn alt" href="https://ethanverse255.gumroad.com/l/demdjo" rel="noopener">Buy on Gumroad</a><a class="btn alt" href="https://payhip.com/b/RxSLm" rel="noopener">Buy on Payhip</a>
 <p class="meta">On Gumroad, code <b>NEWYEAR20</b> takes 20% off through January 31, 2027.</p>
-<p>If you freelance or drive for an app, nobody withholds taxes for you. The bill shows up four times a year, and the hard part is knowing how much to keep aside before then.</p><p>Log income and expenses as they happen. The sheet sorts expenses into Schedule C categories, adds up business miles, and estimates what to set aside for each quarterly payment using the IRS estimated-tax periods.</p>
-<h2 style="margin-top:26px">What's inside</h2>
-<ul class="chk"><li>Income log with client names and a dashboard showing income by client</li><li>Expense log sorted into Schedule C categories</li><li>Mileage log with the deduction calculated for you</li><li>Quarterly tax estimate that includes self-employment tax</li><li>Monthly totals for income, expenses, mileage and profit</li><li>Works in Google Sheets and Excel</li></ul>
-<h2 style="margin-top:26px">Who it's for</h2>
-<p>Freelancers, contractors, 1099 workers, gig drivers and side hustlers.</p>
+<p>Know what you earned, what you can deduct and how much to set aside for taxes, every quarter. This freelancer spreadsheet tracks your income and unpaid invoices, sorts your expenses by Schedule C line, logs your business miles at the IRS rate and works out a suggested payment for each IRS estimated-tax due date.</p>
+<p>Works in Google Sheets (including the phone app) and Microsoft Excel. Instant download.</p>
+<h2 style="margin-top:26px">See your business at a glance</h2>
+<ul class="chk">
+<li>DASHBOARD: pick the whole year, a month or a quarter. 9 number tiles (income, expenses, net profit, profit margin, tax to set aside, mileage, invoices waiting to be paid, income goal reached and your next tax payment) and 5 charts: income vs. expenses by month, where the money goes, income by client, income vs. your monthly goal, and quarterly tax suggested vs. paid</li>
+<li>PROFIT AND TAX: income, fees, expenses, mileage and home office, then self-employment, federal and state tax estimates and what you keep</li>
+<li>TOP CLIENTS and WAITING TO BE PAID tables, oldest due date first</li>
+</ul>
+<h2 style="margin-top:26px">Income and invoices</h2>
+<ul class="chk">
+<li>INCOME: 1,000 ready rows. Date paid, client (a dropdown from your client list), what for, invoice #, income type, amount, fees, net, paid via, invoice date and due date</li>
+<li>STATUS FILLS ITSELF: leave Date paid empty and the invoice shows Waiting, then Overdue after its due date</li>
+<li>DAYS TO GET PAID for every invoice, and counters on top: paid this year, fees, waiting, overdue and average days to get paid</li>
+<li>CLIENTS: contact, email, rate and terms, plus paid this year, share of your income, waiting, jobs and average days to pay, filled in for you</li>
+</ul>
+<h2 style="margin-top:26px">Expenses, mileage and home office</h2>
+<ul class="chk">
+<li>EXPENSES: 22 categories, each matched to an IRS Schedule C line. Meals count 50% automatically, Business % handles shared costs like your phone and internet, and a receipt check flags entries without one</li>
+<li>MILEAGE: type the one-way miles, round trips are doubled, and each trip gets the IRS rate for its date (72.5¢ for January to June 2026 and 76¢ from July 1, 2026 are built in; add new rates as the IRS posts them)</li>
+<li>HOME OFFICE: the IRS simplified method ($5 per square foot, up to 300 sq ft), spread across the year</li>
+</ul>
+<h2 style="margin-top:26px">Quarterly taxes and tax time</h2>
+<ul class="chk">
+<li>QUARTERLY TAXES: income, deductions and profit for each IRS payment period, estimated tax so far, a suggested payment (tax so far minus what you&#x27;ve already paid), due dates, what you paid and the status: paid, due soon or overdue</li>
+<li>HOW IT&#x27;S WORKED OUT: self-employment tax, the half you deduct, federal and state estimates and an optional safety cushion, line by line, using your own rates</li>
+<li>MONTH BY MONTH: income, fees, expenses, mileage, net profit, tax set-aside and running profit for all 12 months</li>
+<li>TAX SUMMARY: your year in Schedule C order (lines 1 to 31), the detail for other expenses, your business miles and the estimated payments you made, ready for your tax preparer</li>
+</ul>
+<h2 style="margin-top:26px">What you get</h2>
+<ul class="chk">
+<li>Freelancer-Income-Expense-Quarterly-Tax-Tracker.xlsx: the blank tracker, set to the 2027 tax year</li>
+<li>The same tracker ending in -SAMPLE: filled with a full example year for a freelance designer, so you can see every tab working</li>
+<li>START-HERE PDF: how to open it in Google Sheets or Excel, and a 10-minute setup</li>
+</ul>
+<h2 style="margin-top:26px">Good to know</h2>
+<ul class="chk">
+<li>Google Sheets: upload the .xlsx file to Google Drive and open it with Google Sheets (steps in the PDF). Free Google account needed</li>
+<li>Excel: Excel 2010 or newer, Excel for Mac and Excel for the web</li>
+<li>Indigo headers with white cells are for typing; grey cells are formulas that calculate for you</li>
+<li>Made for US freelancers and self-employed people. The tax numbers are estimates to plan with, using rates you choose. It is not tax advice. Check IRS.gov for due dates and mileage rates each year</li>
+<li>Digital download only. Nothing is shipped</li>
+<li>For use in your own business. Please don&#x27;t resell or share the files</li>
+</ul>
 <h2 style="margin-top:26px">Questions</h2>
-<details><summary>Is this tax advice?</summary><p>No. The numbers are estimates to help you plan. Check your actual filing with a tax professional or tax software.</p></details><details><summary>Does it handle state taxes?</summary><p>It estimates federal income and self-employment tax. Add your state rate as an extra set-aside if you need to.</p></details>
-<details><summary>How do I get the file?</summary><p>Right after checkout you get a download link on the page and by email. On Etsy, it's under You &rsaquo; Purchases. It's a digital file; nothing is shipped.</p></details>
+<details><summary>Do I need Excel?</summary><p>No. It opens in Google Sheets for free (upload the file to Google Drive), and it also works in Microsoft Excel.</p></details><details><summary>Does it connect to my bank or accounts?</summary><p>No. You type in your own numbers. Nothing is linked to any account.</p></details><details><summary>How do I get the file?</summary><p>Right after checkout you get a download link on the page and by email. On Etsy, it&#x27;s under You &gt; Purchases. It&#x27;s a digital file; nothing is shipped.</p></details>
 </div>
 </div>
 <h2>You might also like</h2>
-<div class="grid"><a class="card" href="./paycheck-budget-debt-payoff-planner"><img src="https://pe56d.s3.amazonaws.com/o_1k8mpir8e8851tb3t1o1ose18o51h.png" alt="Paycheck Budget &amp; Debt Payoff Planner preview" loading="lazy" width="640" height="400"><div class="b"><h3>Paycheck Budget &amp; Debt Payoff Planner</h3><p>Budget spreadsheet that plans by paycheck, not by month, with a debt payoff date.</p><span class="price">$7.99</span></div></a><a class="card" href="./money-planning-bundle"><img src="https://pe56d.s3.amazonaws.com/o_1k8n01seq1mm5r3v1tqc7go76sh.jpg" alt="Money &amp; Planning Bundle preview" loading="lazy" width="640" height="400"><div class="b"><h3>Money &amp; Planning Bundle</h3><p>The paycheck budget, the 2027 planner and the freelancer tax tracker together for 25% less.</p><span class="price">$15.99</span></div></a><a class="card" href="./2027-savings-challenge-bundle"><img src="https://pe56d.s3.amazonaws.com/o_1k8t0kqbhuehnvuipo1hqf1o861l.jpg" alt="2027 Savings Challenge Bundle preview" loading="lazy" width="640" height="400"><div class="b"><h3>2027 Savings Challenge Bundle</h3><p>11 printable savings trackers with real 2027 dates, including the 52-week and 100 envelope challenges.</p><span class="price">$2.49</span></div></a></div>
+<div class="grid">
+<a class="card" href="candle-soap-pricing-calculator"><img src="https://pe56d.s3.amazonaws.com/o_1k92jcr6615mb6buali1c9i6aq1j.jpg" alt="Candle &amp; Soap Pricing Calculator preview" loading="lazy" width="640" height="480"><div class="b"><h3>Candle &amp; Soap Pricing Calculator</h3><p>Candle and soap pricing calculator for Google Sheets and Excel: wax and fragrance calculator, wholesale prices, batches, stock, orders and profit.</p><span class="price">$9.99</span></div></a><a class="card" href="bakery-pricing-calculator"><img src="https://pe56d.s3.amazonaws.com/o_1k92kop101d831j8u18qois8ms41j.jpg" alt="Home Bakery Pricing Calculator preview" loading="lazy" width="640" height="480"><div class="b"><h3>Home Bakery Pricing Calculator</h3><p>Bakery pricing calculator for Google Sheets and Excel: recipe cost in any unit, 3 pricing methods, orders, calendar, shopping list and profit.</p><span class="price">$4.99</span></div></a><a class="card" href="reseller-inventory-profit-tracker"><img src="https://pe56d.s3.amazonaws.com/o_1k94amuvk42j1kk317s81jqo1iel1l.jpg" alt="Reseller Inventory &amp; Profit Tracker preview" loading="lazy" width="640" height="480"><div class="b"><h3>Reseller Inventory &amp; Profit Tracker</h3><p>Reseller spreadsheet for Google Sheets and Excel: inventory, fees for eBay, Poshmark, Mercari, Depop, Whatnot, Facebook and Etsy, real profit,...</p><span class="price">$5.99</span></div></a>
+</div>
 </div>
 </main>
 <footer><div class="wrap">
-<p><a href="https://www.etsy.com/shop/PaycheckAndPlanShop" rel="noopener">Etsy shop</a><a href="https://ethanverse255.gumroad.com" rel="noopener">Gumroad</a><a href="https://payhip.com/paycheckandplan" rel="noopener">Payhip</a><a href="https://www.pinterest.com/ethancardenas038/" rel="noopener">Pinterest</a></p>
-<p>&copy; 2026 Paycheck &amp; Plan, made by Ethan Cardenas in Southern California. Spreadsheets and printables for personal use. Nothing on this site is financial or tax advice.</p>
+<p><a href="https://brambleandbudget.etsy.com" rel="noopener">Etsy shop</a><a href="https://ethanverse255.gumroad.com" rel="noopener">Gumroad</a><a href="https://payhip.com/paycheckandplan" rel="noopener">Payhip</a><a href="./about">About</a></p>
+<p>&copy; 2026 Bramble &amp; Budget, with Festoon &amp; Fizz and Small Batch Math. Spreadsheets and printables for personal use. Nothing on this site is financial, tax or medical advice.</p>
 </div></footer>
 </body>
 </html>
